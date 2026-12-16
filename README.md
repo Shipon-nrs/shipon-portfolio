@@ -1,2 +1,7 @@
-# shipon-portfolio
-A modern, interactive developer portfolio website showcasing my skills, projects, experience, and passion for web development, built with HTML, CSS, and JavaScript.
+# Shipon Portfolio
+
+Personal portfolio website built using HTML, CSS and JavaScript.
+
+Pages: index.html, about.html, projects.html, contact.html
+
+Live site: https://shipon-nrs.github.io/shipon-portfolio/
