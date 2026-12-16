@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Contact | shipon.dev
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header>
+   <a class="brand" href="index.html">
+    shipon<span>.dev</span>
+   </a>
+   <nav aria-label="Main navigation">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="projects.html">
+     Projects
+    </a>
+    <a aria-current="page" class="active" href="contact.html">
+     Contact
+    </a>
+   </nav>
+   <a class="button secondary" href="contact.html">
+    Let’s talk ↗
+   </a>
+  </header>
+  <main>
+   <section class="section-top">
+    <p class="eyebrow">
+     Contact
+    </p>
+    <h2>
+     Let’s start a
+     <span class="accent">
+      conversation.
+     </span>
+    </h2>
+   </section>
+   <section class="contact-grid">
+    <aside class="panel">
+     <h3>
+      Have something in mind?
+     </h3>
+     <p>
+      Share an idea, feedback or a question using the form.
+     </p>
+     <div class="contact-details">
+      <h3>
+       Contact details
+      </h3>
+      <p>
+       Email
+       <br/>
+       <a href="mailto:shipon3898@gmail.com">
+        shipon3898@gmail.com
+       </a>
+      </p>
+      <p>
+       Phone
+       <br/>
+       <a href="tel:+8801738982730">
+        +8801738982730
+       </a>
+      </p>
+      <p>
+       Location
+       <br/>
+       Sylhet, Bangladesh
+      </p>
+     </div>
+     <div class="social-links">
+      <a href="https://github.com/Shipon-nrs" rel="noopener noreferrer" target="_blank">
+       GitHub ↗
+      </a>
+      <a href="https://www.linkedin.com/in/nahidur-rahman-56136b40a/" rel="noopener noreferrer" target="_blank">
+       LinkedIn ↗
+      </a>
+      <a href="mailto:shipon3898@gmail.com">
+       Email ↗
+      </a>
+     </div>
+    </aside>
+    <form class="panel form-grid" onsubmit="alert('Thank you! Demo submission only. No message was sent.'); return false;">
+     <label>
+      Name
+      <input name="name" placeholder="Your name" required="" type="text"/>
+     </label>
+     <label>
+      Email address
+      <input name="email" placeholder="you@example.com" required="" type="email"/>
+     </label>
+     <label class="full">
+      Department
+      <select name="department" required="">
+       <option value="">
+        Choose department
+       </option>
+       <option>
+        CSE
+       </option>
+       <option>
+        EEE
+       </option>
+       <option>
+        BBA
+       </option>
+       <option>
+        Other
+       </option>
+      </select>
+     </label>
+     <fieldset class="full">
+      <legend>
+       Select interests
+      </legend>
+      <label>
+       <input name="interests" type="checkbox" value="web"/>
+       Web Design
+      </label>
+      <label>
+       <input name="interests" type="checkbox" value="programming"/>
+       Programming
+      </label>
+      <label>
+       <input name="interests" type="checkbox" value="database"/>
+       Database
+      </label>
+     </fieldset>
+     <fieldset class="full">
+      <legend>
+       Preferred contact method
+      </legend>
+      <label>
+       <input name="method" required="" type="radio" value="email"/>
+       Email
+      </label>
+      <label>
+       <input name="method" type="radio" value="phone"/>
+       Phone
+      </label>
+     </fieldset>
+     <label class="full">
+      Message or feedback
+      <textarea name="message" placeholder="Tell me about your idea..." required="" rows="5"></textarea>
+     </label>
+     <div class="actions full">
+      <button type="submit">
+       Submit ↗
+      </button>
+      <button class="secondary" type="reset">
+       Reset
+      </button>
+      <button class="secondary" onclick="alert('Welcome to my portfolio!')" type="button">
+       Alert
+      </button>
+     </div>
+    </form>
+   </section>
+  </main>
+  <footer>
+   <span>
+    © 2026 Nahidur Rahman Shipon. All rights reserved.
+   </span>
+   <nav aria-label="Footer navigation">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="projects.html">
+     Projects
+    </a>
+    <a href="contact.html">
+     Contact
+    </a>
+   </nav>
+  </footer>
+  <button aria-label="Back to top" id="top" onclick="window.scrollTo({top:0,behavior:'smooth'})" type="button">
+   ↑
+  </button>
+ </body>
+</html>
